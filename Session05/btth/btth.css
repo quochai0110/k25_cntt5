@@ -1,0 +1,36 @@
+.header{
+    background-color: rgb(2, 132, 199);
+}
+.header h1{
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+.header p{
+    text-align: center;
+    font-style: italic;
+    color: #fff;
+    font-weight: 500;
+}
+/* CSS phần main */
+.main{
+
+}
+/* info */
+
+
+/* action */
+
+/*  services */
+.services{
+
+}
+.services ul{
+    list-style: none;
+}
+.services ul li:hover{
+    color:  rgb(2, 132, 199);
+    cursor: pointer;
+    word-spacing: 3px;
+}

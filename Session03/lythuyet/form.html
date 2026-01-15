@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- 
+        1. Form : hay còn gọi là biểu mẫu dùng để thu thập thông tin gửi dữ liệu 
+        lên server ( đăng ký, đăng nhập, khảo sát, form giao hàng...)
+        2. Các thẻ (ELEMENT) trong FORM
+            + form
+            + label : nhãn dán
+                - có giá trị thuộc tính for == giá trị thuộc tính ID trong input
+                thì khi nhấn vào label sẽ tự động forcus vào ô input
+            + span  : nhãn dán
+            + input ( ô nhập liệu hoặc chọn)
+                - Các thuộc tính trong input
+                    + type : quy định kiểu nhập liệu, mặc định type= text
+                        + password : ẩn giá trị nhập
+                        + number   : nhập số
+                        + email    : nhập đúng định dạng email
+                        + date     : ngày
+                        + month    : tháng
+                        + time     : thời gian
+                        + color    : chọn màu gửi lên server
+                        + button   : nút submit
+                        + submit   : nút gửi
+                        + range    : tiến trình
+                        + reset    : đưa về trạng thái mặc định
+                        + file     : gửi file dữ liệu
+                        + checkbox : chọn nhiều (các môn học yêu thích...)
+                        + radio    : chọn 1 trong nhiều ( giới tính...)
+                    + name :  xác định dữ liệu gửi lên server
+                    + placeholder: văn bản gợi ý trong ô nhập liệu
+                    + value: giá trị khi gửi lên server
+                    + id: định danh cho element 
+                    + disable: vô hiệu hóa các phần tử biểu mẫu.
+                    + required: bắt buộc phải nhập dữ liệu 
+            + button : nút bấm gửi dữ liệu 
+            + select_ option : lựa chọn trong nhiều giá trị 
+            + textarea : tạo ô nhập nhiều dữ liệu văn bản
+        3. các thuộc tính trong form ( attributes || properties)
+            + action : xác định địa chỉ, nơi gửi dữ liệu
+            + method: phương thức gửi dữ liệu
+                - GET: khi gửi dữ liệu thì thông tin sẽ được đính kèm trên URL 
+                - POST: khi gửi dữ liệu thì thông tin sẽ được đính kèm trong form data
+    
+    -->
+    <form action="">
+      <label for="email"> EMAIL </label>
+      <input id="email" placeholder="mời nhập email" type="text" /> <br />
+      <label for="">TYPE= PASSWORD</label>
+      <input type="password" /> <br />
+      <span> PASSWORD</span>
+      <input required type="text" /> <br />
+
+      <span> TYPE= FILE</span>
+      <input type="file" multiple /> <br />
+
+      <span> TYPE= range</span>
+      <input type="range" max="100" value="10" /> <br />
+
+      <span> TYPE= date</span>
+      <input type="date" /> <br />
+
+      <span> TYPE= time</span>
+      <input type="time" /> <br />
+
+      <span> TYPE= color</span>
+      <input type="color" /> <br />
+
+      <p>chọn giới tính</p>
+      <input type="radio" name="gender" /> Nam
+      <input type="radio" name="gender" /> Nữ
+      <input type="radio" name="gender" /> Khác
+      <p>Môn học yêu thích</p>
+      <input type="checkbox" />C++ 
+      <input type="checkbox" />C
+      <input type="checkbox" />HTML_CSS
+      <button>login</button> <br>
+      <select name="" id="">
+        <option value=""> Chọn Thành Phố</option>
+        <option value="">HN</option>
+        <option value="">HCM</option>
+        <option value="">Hải Dương</option>
+      </select>
+      <textarea name="" id=""></textarea>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+/* RESET CSS */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+/* CSS phần đầu */
+.info {
+  background: linear-gradient(#0b2a59, #1a73e8);
+  padding: 50px 150px;
+}
+.info .slogan{
+    /* background-color: red; */
+    width: 200px;
+    text-align: center;
+    padding: 7px;
+    border: 1px solid #dbdbdb;
+    border-radius: 10px;
+    color: #fff;
+}
+.info h1{
+    color: white;
+    font-size: 34px;
+    margin: 10px 0;
+}
+.info .title{
+    color: white;
+    max-width: 570px;
+}
+/* CSS phần nội dung */
+.content {
+}
+/* CSS phần cuối trang */
+.footer {
+}

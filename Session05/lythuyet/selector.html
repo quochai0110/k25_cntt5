@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .hello{
+            color: red;
+        }
+        .btn{
+            border-radius: 5px;
+            border: none;
+            padding: 5px;
+            background-color: red;
+            color: #fff;
+        }
+        .login{
+            background-color: green;
+        }
+
+        #heading{
+            color: tomato;
+        }
+         #name{
+            color: violet;
+        }
+        .name{
+            color: red;
+        }
+        h5{
+            color: green !important;
+        }
+        
+       
+    </style>
+</head>
+<body>
+    <!-- 
+        BỘ CHỌN SELECTOR
+        Class : dùng để gọi element CSS
+            + 1 element có thể có nhiều class
+            + 1 class có thể chung nhiều element 
+        Id    : dùng để định danh cho element 
+        THỨ TỰ ĐỘ ƯU TIÊN TỪ BÉ ĐẾN LỚN
+        ELEMENT ==> CLASS ==> ID ==> IMPORTANT
+        1           10       100     1000
+        Quy tắc đặt tên class
+        1. viết theo tên tiếng anh
+        2. viết thường hết
+        3. quy tắc BEM (BLOCK, ELEMENT, MODIFIER)
+    -->
+        <ul>
+            <li class="hello heading">xin chào </li>
+        </ul>
+        <li class="title">  cntt5 </li>
+        <button class="btn">đăng kí </button>
+        <button class="btn login">đăng nhập </button>
+        <p class="title">tiêu đề 1</p>
+        <p id="heading">tiêu đề 02</p>
+        <div class="content">
+        </div>
+        <div class="header">
+        </div>
+        <div class="main">
+        </div>
+        <h5 class="name" id="name">thứ tự độ ưu tiên SELECTOR trong CSS </h5>
+       
+</body>
+</html>
