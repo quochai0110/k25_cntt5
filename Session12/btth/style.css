@@ -1,0 +1,104 @@
+/* 
+1. RESET CSS
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+.header {
+  background: linear-gradient(90deg, #0d6efd, #0b5ed7);
+  display: flex;
+  height: 64px;
+  align-items: center;
+  justify-content: space-around;
+}
+.header h1 {
+  color: white;
+  font-weight: bold;
+}
+.header .search {
+  width: 400px;
+  height: 32px;
+  /* background-color: red; */
+}
+.header .search input {
+  width: 100%;
+  padding: 8px 16px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+}
+.header .search input::placeholder {
+  color: rgb(41, 164, 246);
+  padding-left: 5px;
+  /* font-size: 24px; */
+}
+.header nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  margin: 10px;
+}
+.header .menu {
+  display: none;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  background-color: #f4f7fc;
+  padding: 0px 100px 0px 200px;
+}
+
+main .hero {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  margin: 30px 0;
+}
+main .hero .progress progress {
+  height: 10px;
+  width: 180px;
+  border-radius: 5px;
+  -webkit-appearance: none;
+}
+main .hero .progress progress::-webkit-progress-value {
+  background-color: rgb(13, 110, 253);
+}
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+  .header {
+    justify-content: space-between;
+    padding: 15px;
+  }
+  .header .search {
+    display: none;
+  }
+  .header nav {
+    display: none;
+  }
+  .header .menu {
+    display: block;
+    color: white;
+    font-size: 28.8px;
+  }
+
+  /* phần main */
+  main {
+    padding: 0 20px 0 20px;
+  }
+  main .hero {
+    flex-direction: column;
+    margin: 20px;
+    align-items: center;
+    text-align: center;
+  }
+  main .hero .title {
+    
+  }
+}
